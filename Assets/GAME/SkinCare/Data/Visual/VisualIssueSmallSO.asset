@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 08cbfccabac6f284c9beeef0ac76f74b, type: 3}
+  m_Name: VisualIssueSmallSO
+  m_EditorClassIdentifier: 
+  issueRootFolder: Assets/GAME/SkinCare/Data/Visual/IssueSmall
+  beforeFolderName: BeforeSprite
+  progressFolderName: ProgressSprite
+  completeFolderName: CompleteSprite
+  overlayFolderName: OverlaySprite
+  startIndex: 0
+  endIndex: 1
+  issueSmallSprites:
+  - id: 0
+    issueName: Lip
+    beforeSprites:
+    - {fileID: 21300000, guid: c88ef0d25a58c54489cf2a5afaeb0d37, type: 3}
+    progressSprites:
+    - {fileID: 21300000, guid: 81f1383a4ef61594d8aaf27cf36efcc2, type: 3}
+    completeSprites:
+    - {fileID: 21300000, guid: dcf8eb384494a494ca3f23b534622371, type: 3}
+    overlaySprites: []
