@@ -3,7 +3,11 @@ using UnityEngine;
 
 namespace SkinCare {
     public class LevelManager : MonoBehaviour {
+        [SerializeField] private LevelInfo levelInfo;
+
         [SerializeField] private ASkinPart[] skinParts;
+
+        public LevelInfo LevelInfo => levelInfo;
 
         private int currentIndex;
 

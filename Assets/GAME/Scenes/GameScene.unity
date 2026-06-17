@@ -2132,6 +2132,7 @@ GameObject:
   m_Component:
   - component: {fileID: 2109543070}
   - component: {fileID: 2109543069}
+  - component: {fileID: 2109543071}
   m_Layer: 0
   m_Name: LevelManager
   m_TagString: Untagged
@@ -2151,6 +2152,33 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0dd8cb83da573054e83724871264ffd4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  levelInfo:
+    id: 0
+    bg:
+      id: 0
+      p: {x: 0, y: 0}
+    vm:
+      id: 0
+      p: {x: 0, y: 0}
+    ib:
+      info:
+        id: 0
+        p: {x: 0, y: 0}
+      issues:
+      - id: 0
+        eis: 0
+        t: 0
+        ps:
+          id: 0
+          p: {x: 0, y: 0}
+        sc:
+        - id: 0
+        bg:
+          id: 0
+          p: {x: 0, y: 0}
+        vm:
+          id: 0
+          p: {x: 0, y: 0}
   skinParts:
   - {fileID: 1108171533}
   - {fileID: 538037093}
@@ -2175,6 +2203,18 @@ Transform:
   - {fileID: 385069117}
   m_Father: {fileID: 2140107743}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2109543071
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2109543068}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7f0c5bcd7f87844aa931f734a8e4d8b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &2140107741
 GameObject:
   m_ObjectHideFlags: 0
@@ -2184,7 +2224,6 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 2140107743}
-  - component: {fileID: 2140107742}
   m_Layer: 0
   m_Name: Manager
   m_TagString: Untagged
@@ -2192,18 +2231,6 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
---- !u!114 &2140107742
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 2140107741}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: d7f0c5bcd7f87844aa931f734a8e4d8b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
 --- !u!4 &2140107743
 Transform:
   m_ObjectHideFlags: 0
