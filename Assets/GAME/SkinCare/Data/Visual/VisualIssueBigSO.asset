@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9b02631f66bbc3a4cadc9b446052f5c7, type: 3}
+  m_Name: VisualIssueBigSO
+  m_EditorClassIdentifier: 
+  issueBigFolder: Assets/GAME/SkinCare/Data/Visual/IssueBig
+  sprites:
+  - {fileID: 21300000, guid: 3704f01b8e422f3499524beb6ae72e18, type: 3}
+  - {fileID: 440021245561560400, guid: 444ae35bcbb1ea7419820781826a43f9, type: 3}
+  - {fileID: -3616189989128143665, guid: c5f3d17bc3c5a4a4cbfb1c47233f4825, type: 3}
+  - {fileID: 946154494569162569, guid: 638ae5d070b6b8548b7f861772960cd3, type: 3}
+  - {fileID: 2156656195337628227, guid: d9c74415e053e08479fcab3ab286ae37, type: 3}
